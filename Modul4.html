@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modul 4 - Benjamin Sitompul</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- CSS Eksternal -->
+    <link rel="stylesheet" href="/css/Modul4.css" />
+</head>
+
+<body>
+    <!-- 🧭 Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black shadow-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="#">MyWebsite</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active hover-animate" href="#home">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link hover-animate" href="#artikel">Artikel</a></li>
+                    <li class="nav-item"><a class="nav-link hover-animate" href="#kontak">Kontak</a></li>
+                    <li class="nav-item">
+                        <button id="btnLoginNav" class="btn btn-outline-light ms-2">Login</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 👋 Pesan Selamat Datang -->
+    <div class="alert alert-info text-center m-0" id="welcomeMsg" role="alert">
+        Selamat datang di halaman saya, semoga harimu menyenangkan 😊
+    </div>
+
+    <!-- 🧍 Profil -->
+    <section id="home" class="container my-5">
+        <div class="profil-container">
+            <div class="profil-container">
+                <div class="profil-wrapper">
+                    <img src="/Image/iben.jpg" alt="Foto Profil" class="profil-img">
+
+                    <div class="profil-text">
+                        <br>
+                        <h2>Benjamin M Sitompul</h2>
+                        <p class="subtext">Mahasiswa D3 Teknologi Komputer</p>
+                        <p>
+                            Saya memiliki ketertarikan di bidang pemrograman, jaringan komputer, dan pengembangan web.
+                            Tujuan saya adalah menjadi profesional IT yang mampu menciptakan solusi digital yang
+                            bermanfaat
+                            bagi masyarakat.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+    </section>
+
+    <!-- 📰 Artikel -->
+    <section id="artikel" class="container mt-5">
+        <h2 class="text-center mb-4">Artikel Saya</h2>
+        <div class="card mb-3 shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Pentingnya Mempelajari Web Development</h5>
+                <p class="card-text">
+                    Menjadi Seorang FullStack Developer adalah salah satu impian saya dalam
+                    meraih masa depan saya.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 📩 Form Kontak -->
+    <section id="kontak" class="container mt-5">
+        <h2 class="text-center mb-4">Hubungi Saya</h2>
+        <form id="contactForm" class="p-4 border rounded shadow-sm bg-light">
+            <div class="mb-3">
+                <label for="name" class="form-label">Nama</label>
+                <input type="text" id="name" class="form-control" placeholder="Masukkan nama Anda">
+            </div>
+            <div class="mb-3">
+                <label for="emailContact" class="form-label">Email</label>
+                <input type="email" id="emailContact" class="form-control" placeholder="Masukkan email Anda">
+            </div>
+            <div class="mb-3">
+                <label for="message" class="form-label">Pesan</label>
+                <textarea id="message" class="form-control" rows="3" placeholder="Tulis pesan Anda..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Kirim</button>
+        </form>
+        <div id="contactAlert" class="alert alert-danger mt-3 d-none">Harap isi semua kolom dengan benar!</div>
+    </section>
+
+    <!-- 🦶 Footer -->
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <p>&copy; 2025 Benjamin Sitompul | Semua Hak Dilindungi</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/JavaScript/ValidasiMod4.js"></script>
+</body>
+
+</html>
